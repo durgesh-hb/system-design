@@ -41,23 +41,26 @@ The following diagrams represent the system's classes, responsibilities, and rel
 
 ### Complete System Design
 
-_Add the complete system UML diagram here._
+<img src="images/parking_lot_uml_full.png" alt="Main and Gate Management UML Diagram">
 
 ### Main and Gate Management
 
-_Add the main and gate management diagram here._
+<img src="images/main_uml.png" width="70%" height="40%" alt="Main and Gate Management UML Diagram">
 
 ### Parking Management
 
-_Add the parking management diagram here._
+<img src="images/parking_lot_uml.png" width="70%" height="50%" alt="Main and Gate Management UML Diagram">
+
 
 ### Vehicle Management
 
-_Add the vehicle management diagram here._
+<img src="images/vehicle_uml.png" width="70%" height="50%" alt="Main and Gate Management UML Diagram">
+
 
 ### Payment Management
 
-_Add the payment management diagram here._
+<img src="images/payment_uml.png" width="70%" height="50%" alt="Main and Gate Management UML Diagram">
+
 
 ## Design Patterns
 
@@ -106,7 +109,3 @@ Used in the payment module to support different payment methods through a common
 - Unit testing for parking and payment operations.
 
 ---
-
-**Project:** Parking Lot Management System  
-**Language:** Java  
-**Category:** Low-Level Design (LLD)
