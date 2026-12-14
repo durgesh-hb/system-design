@@ -12,8 +12,10 @@ public class parkinglot {
 		this.floor = floor;
 	}
 	
+	// finds entire parking floors one by one
 	public parkingspot findspot(vehicle vehicle) {
 		for(parkingfloor floor : floor) {
+			// this check in one particular floor
 			parkingspot spot = floor.findspot(vehicle);
 			
 			if(spot != null) {
