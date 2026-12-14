@@ -25,7 +25,7 @@ public class parkingfloor {
 	}
 	
 	public parkingspot findspot(vehicle vehicle) {
-		
+		// find spot in one particular floor
 		for(parkingspot sp : spot) {
 			if(!sp.isoccupied && sp.canpark(vehicle)) {
 				return sp;
